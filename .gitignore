@@ -1,0 +1,14 @@
+obj/
+*.o
+webserv
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+/tmp/
+*.tmp
+*.tar.gz
+*.zip
+*.md
