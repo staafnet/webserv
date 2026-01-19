@@ -1,24 +1,10 @@
 #!/usr/bin/php-cgi
 <?php
 header("Content-Type: text/html");
+echo "<html><body>";
+echo "<h1>PHP CGI Test</h1>";
+echo "<p>PHP Version: " . phpversion() . "</p>";
+echo "<p>Method: " . ($_SERVER['REQUEST_METHOD'] ?? 'NONE') . "</p>";
+echo "<p>Query: " . ($_SERVER['QUERY_STRING'] ?? 'NONE') . "</p>";
+echo "</body></html>";
 ?>
-<!DOCTYPE html>
-<html>
-<head>
-	<title>CGI Test - PHP</title>
-</head>
-<body>
-	<h1>CGI Script Works!</h1>
-	<h2>PHP Info:</h2>
-	<p><strong>PHP Version:</strong> <?php echo phpversion(); ?></p>
-	
-	<h2>Server Variables:</h2>
-	<ul>
-	<?php
-	foreach ($_SERVER as $key => $value) {
-		echo "<li><strong>$key</strong>: $value</li>";
-	}
-	?>
-	</ul>
-</body>
-</html>
