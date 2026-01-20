@@ -55,3 +55,5 @@ bool Client::isTimedOut(int timeout) const {
 }
 
 const std::string& Client::getWriteBuffer() const { return _writeBuffer; }
+
+int Client::getClientPort() const { return _clientPort; }

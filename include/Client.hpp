@@ -30,6 +30,7 @@ public:
 	bool isResponseReady() const;
 	bool isTimedOut(int timeout) const;
 	const std::string& getWriteBuffer() const;
+	int getClientPort() const;
 };
 
 #endif
